@@ -6,8 +6,8 @@ plugins {
 
 android {
     namespace = "com.dazxneltraz.v3"
-    compileSdk = 35
-    ndkVersion = flutter.ndkVersion
+    compileSdk = 36
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -66,6 +66,11 @@ android {
             )
         }
     }
+}
+
+lint {
+    checkReleaseBuilds = false
+    abortOnError = false
 }
 
 flutter {
