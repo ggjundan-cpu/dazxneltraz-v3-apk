@@ -7,6 +7,10 @@ plugins {
 android {
     namespace = "com.dazxneltraz.v3"
     compileSdk = 36
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
     ndkVersion = "27.0.12077973"
 
     compileOptions {
@@ -68,10 +72,6 @@ android {
     }
 }
 
-lint {
-    checkReleaseBuilds = false
-    abortOnError = false
-}
 
 flutter {
     source = "../.."
