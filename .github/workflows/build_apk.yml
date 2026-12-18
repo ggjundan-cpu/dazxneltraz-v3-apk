@@ -20,14 +20,9 @@ jobs:
 
       - name: Accept Android licenses
         run: |
-          SDKMANAGER=$(command -v sdkmanager || echo "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager")
-          echo "sdkmanager: $SDKMANAGER"
-          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
-
-      - name: Install NDK 27 + android-35
-        run: |
-          SDKMANAGER=$(command -v sdkmanager || echo "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager")
-          yes | "$SDKMANAGER" --install "ndk;27.0.12077973" "platforms;android-35" "build-tools;35.0.0"
+          SM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          [ -x "$SM" ] || SM=$(command -v sdkmanager)
+          yes | "$SM" --licenses > /dev/null 2>&1 || true
 
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
