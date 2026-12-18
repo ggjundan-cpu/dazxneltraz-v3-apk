@@ -724,7 +724,7 @@ class _BugSenderPageState extends State<BugSenderPage> {
       backgroundColor: scaffoldBg,
       appBar: AppBar(
         title: Text(
-          "BUG SENDER MANAGER",
+          "BUGSENDER L=${isLoading?1:0} E=${errorMessage != null ? 'YES' : 'NO'} N=${senderList.length}",
           style: TextStyle(
             color: titleColor,
             fontFamily: 'Rajdhani',

@@ -8775,7 +8775,21 @@ class _DashboardPageState extends State<DashboardPage>
   
   Widget _safeDashboardContent() {
     try {
-      return _buildDashboardContent();
+      final c = _buildDashboardContent();
+      return Column(
+        children: [
+          Container(
+            color: Colors.red,
+            width: double.infinity,
+            padding: const EdgeInsets.all(4),
+            child: Text(
+              'DBG HOME: news=${newsList.length} bottom=${_bottomNavIndex} onHome=$_onHomePage',
+              style: const TextStyle(color: Colors.white, fontSize: 10),
+            ),
+          ),
+          Expanded(child: c),
+        ],
+      );
     } catch (e, st) {
       debugPrint('Dashboard content error: $e\n$st');
       return ListView(
