@@ -2855,7 +2855,7 @@ class _DashboardPageState extends State<DashboardPage>
   }
 
   void _connectToWebSocket() {
-    channel = WebSocketChannel.connect(Uri.parse('wss://ws-dark.darkverse.my.id'));
+    channel = WebSocketChannel.connect(Uri.parse('ws://38.17.125.133:2374/ws'));
     channel.sink.add(jsonEncode({"type": "validate", "key": sessionKey, "androidId": androidId}));
     channel.sink.add(jsonEncode({"type": "stats"}));
     channel.stream.listen((event) {
