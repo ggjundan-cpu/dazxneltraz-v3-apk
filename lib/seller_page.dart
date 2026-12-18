@@ -61,8 +61,8 @@ class _SellerPageState extends State<SellerPage> with SingleTickerProviderStateM
   Uint8List? _buktiBytes;
   String? _buktiName;
   bool _submittingStoran = false;
-  static const String _gopayNumber = '089502634869';
-  static const String _danaNumber = '083845994258';
+  static const String _gopayNumber = '083165984070';
+  static const String _danaNumber = '083165984070';
   /// 0 = BUAT, 1 = UP ROLE
   int _mainTab = 0;
   int _earningsRp = 0;

@@ -36,7 +36,7 @@ class _FingerprintAuthPageState extends State<FingerprintAuthPage>
   bool _isSuccess = false;
   bool _navigating = false;
   bool _showCredits = false;
-  int _creditStep = 0; // 1=WATFORDD, 2=BAGUZZ
+  int _creditStep = 0; // 1=DANZVR21 dev, 2=DANZVR21 owner
   int _colorPhase = 0;
 
   static const List<Color> _scanColors = [
@@ -200,7 +200,7 @@ class _FingerprintAuthPageState extends State<FingerprintAuthPage>
     await Future.delayed(const Duration(milliseconds: 700));
     if (!mounted) return;
 
-    // 1) BAGUZZ — ngetik + jeda 4 detik
+    // 1) DANZVR21 owner — ngetik + jeda 4 detik
     setState(() {
       _showCredits = true;
       _creditStep = 1;
@@ -208,7 +208,7 @@ class _FingerprintAuthPageState extends State<FingerprintAuthPage>
     await Future.delayed(const Duration(milliseconds: 4000));
     if (!mounted) return;
 
-    // crossfade ke WATFORDD
+    // crossfade ke DANZVR21 dev
     setState(() => _creditStep = 3);
     await Future.delayed(const Duration(milliseconds: 450));
     if (!mounted) return;
@@ -227,21 +227,21 @@ class _FingerprintAuthPageState extends State<FingerprintAuthPage>
   Widget _buildCreditsOverlay() {
     Widget child;
     if (_creditStep == 1) {
-      // anime = BAGUZZ (pemilik)
+      // anime = DANZVR21 owner
       child = const _CreditBlock(
         key: ValueKey('bag'),
         imagePath: 'assets/images/pp_watfordd.jpg',
         role: 'PEMILIK PROJECTS DAZXNELTRAZ V3',
-        name: 'BAGUZZ',
+        name: 'DANZVR21',
         accent: Color(0xFF60A5FA),
       );
     } else if (_creditStep == 2) {
-      // foto mobil = WATFORDD (developer)
+      // foto mobil = DANZVR21 dev
       child = const _CreditBlock(
         key: ValueKey('wat'),
         imagePath: 'assets/images/pp_baguzz.jpg',
         role: 'DEVELOPER',
-        name: 'WATFORDD',
+        name: 'DANZVR21',
         accent: Color(0xFF0080FF),
       );
     } else {

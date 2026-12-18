@@ -76,8 +76,8 @@ class StoranPage extends StatefulWidget {
 class _StoranPageState extends State<StoranPage> {
   bool get _isTimed => widget.storanType == 'timed';
 
-  static const String danaNumber = '083845994258';
-  static const String gopayNumber = '089502634869';
+  static const String danaNumber = '083165984070';
+  static const String gopayNumber = '083165984070';
   static const String danaName = 'pastikan nomor benar';
   static const String gopayName = 'pastikan nomor benar';
 
@@ -449,10 +449,10 @@ class _StoranPageState extends State<StoranPage> {
       String name;
       try {
         bd = await rootBundle.load('assets/images/qris_storan.png');
-        name = 'azurax_qris.png';
+        name = 'dazxneltraz_qris.png';
       } catch (_) {
         bd = await rootBundle.load('assets/images/qris_storan.jpg');
-        name = 'azurax_qris.jpg';
+        name = 'dazxneltraz_qris.jpg';
       }
       final bytes = bd.buffer.asUint8List();
 

@@ -268,8 +268,8 @@ class _DashboardPageState extends State<DashboardPage>
   
   static const List<String> _poweredByLines = [
     'Hello world',
-    'Developer by Bguszs',
-    'Didukung oleh watfordd',
+    'Developer by danzvr21',
+    'Didukung oleh danzvr21',
   ];
   int _poweredByLineIndex = 0;
   String _poweredByDisplay = '';
@@ -3237,7 +3237,7 @@ class _DashboardPageState extends State<DashboardPage>
                                   child: Column(
                                     crossAxisAlignment: CrossAxisAlignment.start,
                                     children: [
-                                      Text('watfordd', style: TextStyle(color: AppTheme.instance.textPrimary, fontSize: 13, fontWeight: FontWeight.w700)),
+                                      Text('danzvr21', style: TextStyle(color: AppTheme.instance.textPrimary, fontSize: 13, fontWeight: FontWeight.w700)),
                                       Text('support', style: TextStyle(color: _textSecondary, fontSize: 10)),
                                     ],
                                   ),
@@ -6841,7 +6841,7 @@ class _DashboardPageState extends State<DashboardPage>
     // DAZXNELTRAZ V3 TEAM — 2 kartu: Developer + Pemilik (style core crew)
     final members = [
       {
-        'name': 'watfordd',
+        'name': 'danzvr21',
         'role': 'Pengembang',
         'badge': 'DEVELOPER',
         'handle': '@dazxneltraz12',
@@ -6851,7 +6851,7 @@ class _DashboardPageState extends State<DashboardPage>
         'badgeBorder': const Color(0xFFE11D48),
       },
       {
-        'name': 'baguzz',
+        'name': 'danzvr21',
         'role': 'Pemilik',
         'badge': 'FOUNDER',
         'handle': '@dazxneltraz12',
@@ -7704,7 +7704,7 @@ class _DashboardPageState extends State<DashboardPage>
               icon: Icons.send_rounded,
               label: "JOIN CHANNEL",
               sublabel: "Channel information",
-              onTap: () => _openUrl("https://t.me/infoDazxneltraz V3"),
+              onTap: () => _openUrl("https://t.me/dazxneltraz12"),
               color: const Color(0xFF00DDFF),
             ),
           ),

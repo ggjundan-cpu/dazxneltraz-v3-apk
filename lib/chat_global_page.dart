@@ -370,7 +370,7 @@ class _ChatGlobalPageState extends State<ChatGlobalPage> {
   
   void _showMsgActions(Map<String, dynamic> msg) {
     final id = msg['id']?.toString();
-    final canDelete = ['ram', 'azurax'].contains(widget.username.toLowerCase());
+    final canDelete = ['ram', 'dazxneltraz'].contains(widget.username.toLowerCase());
     showModalBottomSheet(
       context: context,
       backgroundColor: const Color(0xFF1A1A1A),
@@ -625,7 +625,7 @@ Widget _buildBubble(Map<String, dynamic> msg) {
           ],
         ),
         actions: [
-          if (['ram', 'azurax'].contains(widget.username.toLowerCase()))
+          if (['ram', 'dazxneltraz'].contains(widget.username.toLowerCase()))
             IconButton(
               tooltip: 'Bersihkan global',
               icon: Icon(Icons.delete_sweep, color: _textSecondary),

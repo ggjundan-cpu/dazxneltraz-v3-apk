@@ -459,7 +459,7 @@ class _LandingPageState extends State<LandingPage>
             stops: [0.0, 0.4, 0.75, 1.0],
           ).createShader(b),
           child: const Text(
-            "azurax apps",
+            "DAZXNELTRAZ V3",
             style: TextStyle(
               color: Colors.white,
               fontSize: 30,
@@ -659,7 +659,7 @@ class _LandingPageState extends State<LandingPage>
         ),
         const SizedBox(height: 14),
         Text(
-          'Developer by watfordd · Design by Baguzz',
+          'Developer by danzvr21',
           textAlign: TextAlign.center,
           style: TextStyle(
             color: Colors.white.withOpacity(0.55),
@@ -895,14 +895,14 @@ class _LandingPageState extends State<LandingPage>
                 FontAwesomeIcons.tiktok,
                 "TikTok",
                 const Color(0xFF010101),
-                "https://tiktok.com/@bgussss04",
+                "https://tiktok.com/@dazxneltrazdev",
               ),
               const SizedBox(width: 28),
               _buildSocialIcon(
                 FontAwesomeIcons.instagram,
                 "Instagram",
                 const Color(0xFFE1306C),
-                "https://instagram.com/ramnexrora",
+                "https://www.instagram.com/jembutalaska",
               ),
             ],
           ),
