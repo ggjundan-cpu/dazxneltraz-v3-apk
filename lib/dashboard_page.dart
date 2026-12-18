@@ -3183,7 +3183,7 @@ class _DashboardPageState extends State<DashboardPage>
                                   child: Column(
                                     crossAxisAlignment: CrossAxisAlignment.start,
                                     children: [
-                                      Text('Baguszs', style: TextStyle(color: AppTheme.instance.textPrimary, fontSize: 13, fontWeight: FontWeight.w700)),
+                                      Text('danzvr21', style: TextStyle(color: AppTheme.instance.textPrimary, fontSize: 13, fontWeight: FontWeight.w700)),
                                       Text('Developer', style: TextStyle(color: _textSecondary, fontSize: 10)),
                                     ],
                                   ),

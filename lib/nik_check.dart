@@ -12,7 +12,7 @@ class NikCheckerPage extends StatefulWidget {
   State<NikCheckerPage> createState() => _NikCheckerPageState();
 }
 
-class _NikCheckerPageState extends State<NikCheckerPage> with SingleTickerProviderStateMixin {
+class _NikCheckerPageState extends State<NikCheckerPage> with TickerProviderStateMixin {
   final TextEditingController _nikController = TextEditingController();
   bool _isLoading = false;
   Map<String, dynamic>? _data;

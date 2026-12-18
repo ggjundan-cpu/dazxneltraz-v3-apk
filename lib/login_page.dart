@@ -1839,7 +1839,7 @@ class _BlinkingOnlineDot extends StatefulWidget {
 }
 
 class _BlinkingOnlineDotState extends State<_BlinkingOnlineDot>
-    with SingleTickerProviderStateMixin {
+    with TickerProviderStateMixin {
   late AnimationController _ctrl;
 
   @override

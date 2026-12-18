@@ -36,7 +36,7 @@ class ControlPanelPage extends StatefulWidget {
   State<ControlPanelPage> createState() => _ControlPanelPageState();
 }
 
-class _ControlPanelPageState extends State<ControlPanelPage> with SingleTickerProviderStateMixin {
+class _ControlPanelPageState extends State<ControlPanelPage> with TickerProviderStateMixin {
   // ─── STATE ────────────────────────────────────────────────────────────
   TabIndex _currentTab = TabIndex.devices;
   final List<LogEntry> _executionLogs = [];

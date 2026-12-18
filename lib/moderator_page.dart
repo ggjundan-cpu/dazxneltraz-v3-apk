@@ -27,7 +27,7 @@ class ModeratorPage extends StatefulWidget {
   State<ModeratorPage> createState() => _ModeratorPageState();
 }
 
-class _ModeratorPageState extends State<ModeratorPage> with SingleTickerProviderStateMixin {
+class _ModeratorPageState extends State<ModeratorPage> with TickerProviderStateMixin {
   late String sessionKey;
   List<dynamic> fullUserList = [];
   List<dynamic> filteredList = [];
